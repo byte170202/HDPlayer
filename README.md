@@ -4,12 +4,12 @@ HDPlayer 是一款面向 Windows 和 macOS 的桌面播放器，支持连接 Emb
 
 ## 下载安装
 
-当前正式版为 **1.1.1**。[查看更新说明](https://github.com/byte170202/HDPlayer/releases/tag/v1.1.1)
+当前正式版为 **1.1.2**。[查看更新说明](https://github.com/byte170202/HDPlayer/releases/tag/v1.1.2)
 
 | 平台 | 安装包 |
 | --- | --- |
-| Windows x64 | [下载 EXE 安装包](https://github.com/byte170202/HDPlayer/releases/download/v1.1.1/HDPlayer-1.1.1-win-x64.exe) |
-| macOS 15.0 及以上，Apple Silicon（arm64） | [下载 DMG 安装包](https://github.com/byte170202/HDPlayer/releases/download/v1.1.1/HDPlayer-1.1.1-mac-arm64.dmg) |
+| Windows x64 | [下载 EXE 安装包](https://github.com/byte170202/HDPlayer/releases/download/v1.1.2/HDPlayer-1.1.2-win-x64.exe) |
+| macOS 15.0 及以上，Apple Silicon（arm64） | [下载 DMG 安装包](https://github.com/byte170202/HDPlayer/releases/download/v1.1.2/HDPlayer-1.1.2-mac-arm64.dmg) |
 
 其他版本见 [GitHub Releases](https://github.com/byte170202/HDPlayer/releases)。
 
@@ -22,20 +22,6 @@ HDPlayer 是一款面向 Windows 和 macOS 的桌面播放器，支持连接 Emb
 - **AI 字幕翻译（实验功能）**：在「设置 → 实验功能 → AI 翻译」中配置自己的 AI 服务，为外语文字字幕显示双语字幕。
 
 ## 界面预览
-
-### 首页
-
-![HDPlayer 首页，展示媒体库、继续观看和最新电影](./home.png)
-
-从「继续观看」接着上次的进度，也可以浏览媒体库和最新电影。
-
-### 电影详情
-
-![HDPlayer 电影详情，展示影片背景、剧情简介、音轨和字幕选项](./movie-details.png)
-
-在详情页查看剧情简介和媒体信息，切换音轨与字幕，或继续播放和收藏影片。
-
-*首页与电影详情使用演示数据和生成的配图。*
 
 ### 播放页面
 
