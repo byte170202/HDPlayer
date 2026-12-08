@@ -4,12 +4,12 @@ HDPlayer 是一款面向 Windows 和 macOS 的桌面播放器，支持连接 Emb
 
 ## 下载安装
 
-当前正式版为 **1.1.2**。[查看更新说明](https://github.com/byte170202/HDPlayer/releases/tag/v1.1.2)
+当前正式版为 **1.1.3**。[查看更新说明](https://github.com/byte170202/HDPlayer/releases/tag/v1.1.3)
 
 | 平台 | 安装包 |
 | --- | --- |
-| Windows x64 | [下载 EXE 安装包](https://github.com/byte170202/HDPlayer/releases/download/v1.1.2/HDPlayer-1.1.2-win-x64.exe) |
-| macOS 15.0 及以上，Apple Silicon（arm64） | [下载 DMG 安装包](https://github.com/byte170202/HDPlayer/releases/download/v1.1.2/HDPlayer-1.1.2-mac-arm64.dmg) |
+| Windows x64 | [下载 EXE 安装包](https://github.com/byte170202/HDPlayer/releases/download/v1.1.3/HDPlayer-1.1.3-win-x64.exe) |
+| macOS 15.0 及以上，Apple Silicon（arm64） | [下载 DMG 安装包](https://github.com/byte170202/HDPlayer/releases/download/v1.1.3/HDPlayer-1.1.3-mac-arm64.dmg) |
 
 其他版本见 [GitHub Releases](https://github.com/byte170202/HDPlayer/releases)。
 
